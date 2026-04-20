@@ -1,0 +1,10 @@
+langchain==0.1.17
+langchain-community==0.0.36
+langchain-ibm
+langchain-text-splitters
+faiss-cpu
+pypdf
+gradio
+python-dotenv
+pytesseract
+pillow

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+my_env/
+
+.gradio/
+flagged/
+
+app.log
+
+.git/
+.gitignore
