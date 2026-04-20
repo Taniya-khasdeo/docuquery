@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+my_env/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+app.log
+
+# Gradio temp files
+.gradio/
+flagged/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
